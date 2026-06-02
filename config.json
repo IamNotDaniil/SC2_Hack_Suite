@@ -1,0 +1,9 @@
+{
+  "EnableFogRemover": true,
+  "EnableMapOverlay": true,
+  "EnableAutoSplit": true,
+  "EnablePriorityTargeting": true,
+  "EnableObserverScout": true,
+  "EnableAutoProduction": true,
+  "UpdateIntervalMs": 100
+}
